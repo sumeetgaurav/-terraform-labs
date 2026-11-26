@@ -1,0 +1,9 @@
+sudo yum install -y yum-utils shadow-utils
+sudo yum-config-manager --add-repo https://rpm.releases.hashicorp.com/AmazonLinux/hashicorp.repo
+sudo yum install -y terraform
+terraform -v
+
+
+These commands work on both Amazon Linux 2 and Amazon Linux 2023. On 2023, yum is just another name for dnf, so the dnf commands in your note also install the same latest version.
+
+terraform -v should print Terraform v1.17.2 on linux_amd64. If you already have Terraform installed, run sudo yum update -y terraform to move to the latest version.
